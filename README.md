@@ -49,6 +49,6 @@ All settings are configurable in `config.yml`:
 ---
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/quickcontrol/JustHearts?style=for-the-badge)
-![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20.5%2B-green?style=for-the-badge)
+![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20+%2B-green?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge)
 [![Buy me a Ko-fi](https://img.shields.io/badge/Ko--fi-☕-ff5e5e?styl)]()
