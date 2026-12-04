@@ -1,0 +1,17 @@
+me\havethacourage\justhearts\update\UpdateChecker.class
+me\havethacourage\justhearts\config\Settings.class
+me\havethacourage\justhearts\Main.class
+me\havethacourage\justhearts\config\Settings$MessageType.class
+me\havethacourage\justhearts\util\Text.class
+me\havethacourage\justhearts\heart\HeartManager.class
+me\havethacourage\justhearts\command\JustHeartsCommand$Sub.class
+me\havethacourage\justhearts\config\FeedbackType.class
+me\havethacourage\justhearts\config\Settings$Pvp.class
+me\havethacourage\justhearts\feedback\Feedback.class
+me\havethacourage\justhearts\data\HeartStorage.class
+me\havethacourage\justhearts\command\JustHeartsCommand.class
+me\havethacourage\justhearts\config\Settings$SoundEffect.class
+me\havethacourage\justhearts\config\Settings$ParticleEffect.class
+me\havethacourage\justhearts\listener\PvpListener.class
+me\havethacourage\justhearts\listener\PlayerListener.class
+me\havethacourage\justhearts\feedback\Feedback$1.class

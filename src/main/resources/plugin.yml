@@ -1,0 +1,38 @@
+name: JustHearts
+author: havethacourage
+website: https://discord.com/users/322404947226525696
+description: Plugin adds hearts per experience level.
+version: ${project.version}
+main: me.havethacourage.justhearts.Main
+api-version: '1.21'
+
+commands:
+  justhearts:
+    description: Hearts management commands
+    usage: /justhearts [add|remove|reload|checkup|info]
+
+permissions:
+  justhearts.*:
+    description: All JustHearts permissions
+    default: op
+    children:
+      justhearts.add: true
+      justhearts.remove: true
+      justhearts.reload: true
+      justhearts.info: true
+      justhearts.checkup: true
+  justhearts.add:
+    description: Allows adding permanent hearts to a player
+    default: op
+  justhearts.remove:
+    description: Allows removing permanent hearts from a player
+    default: op
+  justhearts.reload:
+    description: Allows reloading the config
+    default: op
+  justhearts.info:
+    description: Allows showing info about a player's hearts
+    default: op
+  justhearts.checkup:
+    description: Allows force-checking all online players' hearts
+    default: op

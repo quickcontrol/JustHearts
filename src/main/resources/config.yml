@@ -1,0 +1,131 @@
+# ============================================================== #
+#        __            _                         _
+#        \ \ _   _ ___| |_  /\  /\___  __ _ _ __| |_ ___
+#         \ \ | | / __| __|/ /_/ / _ \/ _` | '__| __/ __|
+#      /\_/ / |_| \__ \ |_/ __  /  __/ (_| | |  | |_\__ \
+#      \___/ \__,_|___/\__\/ /_/ \___|\__,_|_|   \__|___/
+#
+#
+# This plugin allows you to add permanent hearts
+# to players and gives bonus hearts based on
+# player levels and pvp mechanics.
+#
+# Text format: MiniMessage, e.g.
+#   <red>text</red>   <#ff8800>text   <gradient:#ff0000:#ffff00>text</gradient>
+# Legacy codes (&a, &l, &#rrggbb) still work too.
+# Placeholders like %player% / %amount% are written as before.
+# ============================================================== #
+
+# Maximum health a player can have, in HP (2 HP = 1 heart).
+# 40 = 20 hearts. Applies to permanent + level + pvp hearts together.
+max-hearts: 40
+
+# How many permanent hearts a new player starts with
+default-hearts: 10
+
+# Check GitHub for a newer plugin version on startup
+check-updates: true
+
+# Prefix for command replies
+prefix: "<gradient:#ff4d4d:#ff9a9a>ᴊᴜꜱᴛʜᴇᴀʀᴛꜱ</gradient> <gray>» <reset>"
+
+# ==========================
+# Data autosave
+# ==========================
+autosave:
+  enabled: true
+  interval: 5   # Minutes
+
+# ==========================
+# Level-based hearts bonus
+# A player gets the listed hearts once their level reaches the key.
+# Example: level 10 = +1 heart, level 20 = +1 more heart, etc.
+# ==========================
+level-hearts:
+  "10": 1
+  "20": 1
+  "30": 1
+  "40": 1
+  "50": 1
+  "60": 1
+  "70": 1
+  "80": 1
+  "90": 1
+  "100": 1
+
+# ==========================
+# PvP mechanics
+# ==========================
+pvp-steal:
+  enabled: true           # Enable/Disable Heart steal mechanics
+  amount: 1               # How many hearts are stolen on a successful kill
+  chance: 1.0             # Steal chance (1.0 = 100%, 0.5 = 50%)
+  miss-feedback: true     # Show message and sound on failed attempt
+
+# ==========================
+# Messages
+# ==========================
+messages:
+  gain: "<green>You got hearts!"
+  lose: "<red>You lost hearts!"
+  reload-message: "<green>Success!"
+  player-not-found: "<red>Player not found!"
+  invalid-amount: "<red>Invalid number!"
+  no-permission: "<red>You don't have permission!"
+  checkup: "<green>Checked and updated %count% players."
+  usage-add: '<yellow>Usage: /justhearts add \<player> \<amount>'
+  usage-remove: '<yellow>Usage: /justhearts remove \<player> \<amount>'
+  usage-info: '<yellow>Usage: /justhearts info \<player>'
+  usage-checkup: '<yellow>Usage: /justhearts checkup'
+  add-heart-admin-message: "<green>Added %amount% hearts to %player%!"
+  remove-heart-admin-message: "<red>Removed %amount% hearts from %player%!"
+  help-header: "<gradient:#ff4d4d:#ff9a9a>— ᴊᴜꜱᴛʜᴇᴀʀᴛꜱ ᴄᴏᴍᴍᴀɴᴅꜱ —</gradient>"
+  info-header: "<gradient:#ff4d4d:#ff9a9a>— ᴊᴜꜱᴛʜᴇᴀʀᴛꜱ —</gradient>"
+  info-player: "<yellow>Player:"
+  info-permanent: "<yellow>Permanent hearts:"
+  info-level: "<yellow>Level hearts:"
+  info-total: "<yellow>Total HP:"
+  pvp-steal-killer: "<green>You stole %amount% heart(s) from %victim%!"
+  pvp-steal-victim: "<red>%killer% stole %amount% heart(s) from you!"
+  pvp-steal-miss: "<gray>You failed to steal a heart..."
+  pvp-steal-max: "<gray>You already have the maximum number of hearts!"
+
+# ==========================
+# Message type for gain/lose heart notifications
+# Options: chat, actionbar, title
+# ==========================
+message-type:
+  gain: actionbar
+  lose: actionbar
+
+# ==========================
+# Sounds configuration
+# "name" is a namespaced sound key (as in /playsound), not an enum name
+# ==========================
+sounds:
+  gain:
+    enabled: true
+    name: "entity.allay.ambient_with_item"
+    volume: 0.15
+    pitch: 1.1
+  lose:
+    enabled: true
+    name: "entity.allay.hurt"
+    volume: 0.15
+    pitch: 1.0
+
+# ==========================
+# Particles configuration
+# "name" is a Bukkit Particle name (HEART, ANGRY_VILLAGER, ...)
+# ==========================
+particles:
+  gain:
+    enabled: true
+    name: "HEART"
+    count: 10
+    spread: 0.5
+  lose:
+    enabled: true
+    name: "ANGRY_VILLAGER"
+    count: 10
+    spread: 0.5
